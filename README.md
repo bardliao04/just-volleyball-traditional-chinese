@@ -1,6 +1,6 @@
 # Just Volleyball 繁體中文補丁
 
-適用於 Windows Steam 版 **Just Volleyball 1.1.5** 的非官方繁體中文補丁，翻譯範圍涵蓋操作教學、選單、場地、成就與比賽提示，部分內容仍保留原文。
+適用於 Windows Steam 版 **Just Volleyball 1.1.6** 的非官方繁體中文補丁，翻譯範圍涵蓋操作教學、選單、場地、成就與比賽提示，部分內容仍保留原文。
 
 本補丁並非官方製作或發行。其他遊戲版本會自動使用相容模式。
 
@@ -8,7 +8,7 @@
 
 安裝前請先關閉遊戲。
 
-1. [下載 JustVolleyball-zh-TW-v1.0.1.zip](https://github.com/bardliao04/just-volleyball-traditional-chinese/releases/download/v1.0.1/JustVolleyball-zh-TW-v1.0.1.zip)。
+1. [下載 JustVolleyball-zh-TW-v1.0.2.zip](https://github.com/bardliao04/just-volleyball-traditional-chinese/releases/download/v1.0.2/JustVolleyball-zh-TW-v1.0.2.zip)。
 2. 將壓縮檔完整解壓縮至資料夾，請勿直接在壓縮檔內執行工具。
 3. 開啟「開啟繁中工具.cmd」，依照畫面提示選擇所需功能。
 
