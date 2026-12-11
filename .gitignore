@@ -1,0 +1,14 @@
+# Keep the public repository separate from the build and test workspace.
+/work/
+/outputs/
+/專案記憶.md
+*.pck
+*.gdc
+*.scn
+*.res
+*.exe
+*.dll
+*.zip
+*.log
+override.cfg
+install-state.json
