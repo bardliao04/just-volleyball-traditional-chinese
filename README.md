@@ -1,22 +1,36 @@
 # Just Volleyball 繁體中文補丁
 
-Just Volleyball 的非官方繁中漢化，適用於 Windows Steam 版。翻譯涵蓋遊戲介面、教學、場地名稱、稱號和比賽提示。
+Windows Steam 版 **Just Volleyball** 的非官方繁體中文補丁，翻譯範圍涵蓋操作教學、選單、場地、成就與比賽提示，部分內容仍保留原文。
+
+**遊戲 1.1.5 提供完整漢化。** 遊戲更新後，補丁會自動使用相容模式。
 
 ## 下載與安裝
 
-**[下載 v1.0 ZIP](https://github.com/bardliao04/just-volleyball-traditional-chinese/releases/download/v1.0/JustVolleyball-zh-TW-v1.0.zip)** · [發行說明與版本資訊](https://github.com/bardliao04/just-volleyball-traditional-chinese/releases/tag/v1.0)
+安裝前請先關閉遊戲。
 
-v1.0 支援遊戲 **1.1.5**。
+1. [下載 JustVolleyball-zh-TW-v1.0.zip](https://github.com/bardliao04/just-volleyball-traditional-chinese/releases/download/v1.0/JustVolleyball-zh-TW-v1.0.zip)。
+2. 將壓縮檔完整解壓縮至資料夾，請勿直接在壓縮檔內執行工具。
+3. 開啟「開啟繁中工具.cmd」，依照畫面提示選擇所需功能。
 
-1. 從發行頁的 Assets 下載 `JustVolleyball-zh-TW-v1.0.zip`。
-2. 關閉遊戲，解壓縮後開啟 `開啟繁中工具.cmd`，選 **1** 安裝或更新。
-3. 若已安裝其他漢化，選 **2** 可停用工具能辨識的舊漢化並換裝本補丁，舊檔案會保留。若無法辨識，請先用原工具移除。
-4. 要移除本補丁時，重新開啟同一工具，選 **3**。
+工具提供以下選項：
 
-## 使用範圍
+- **1 安裝或更新**：首次安裝或更新本補丁時，請選擇此項。
+- **2 換用本補丁**：適合已安裝其他漢化的使用者。工具會停用可辨識的舊漢化，並保留舊檔案；若無法辨識，請先使用原漢化工具移除，再安裝本補丁。
+- **3 移除本補丁**：移除本補丁的效果，恢復安裝前的顯示方式。
 
-補丁使用本機 Steam 遊戲資源，在第一次啟動時建立繁中顯示資源。遊戲更新後，請以發行頁列出的支援版本為準。
+請避免同時啟用多套漢化，以免發生文字顯示或資源載入衝突。安裝、更新或移除完成後，再重新啟動遊戲確認顯示結果。
 
-此補丁供離線使用。線上遊玩前請移除補丁，遵守官方線上協議。[Just Volleyball 線上協議](https://store.steampowered.com/eula/5037200_eula_0)
+## 補丁怎麼運作
 
-遊戲由 temkosoft 開發。補丁使用 Noto Sans TC，字型授權隨 ZIP 提供。[Steam 遊戲頁](https://store.steampowered.com/app/5037200/just_volleyball/)
+第一次啟動時，補丁會利用你電腦上已安裝的 Steam 遊戲檔案，建立繁體中文顯示所需的資源，並保留原始執行檔與主資源包。
+
+遊戲更新後，相容模式仍會翻譯能在字典中找到完整對應的原文。新增或改寫的文字會顯示原文。部分仰賴原場景或特殊顯示處理的內容也會恢復原文。若未來遊戲更換載入方式或引擎，補丁可能需要調整才能繼續運作。
+
+## 線上遊玩
+
+目前在測試電腦上使用本補丁遊玩線上模式，尚未遇到異常；但這僅代表目前的測試結果，無法保證所有環境或後續遊戲版本皆可正常使用。
+
+**官方線上協議第 3 條禁止在線上遊玩時修改遊戲。** 本補丁透過本機 Steam 遊戲檔案建立繁中顯示資源，並保留原始執行檔與主資源包。目前尚未確認本補丁獲准線上使用，也無法保證帳號或連線不受限制。[Just Volleyball 線上協議](https://store.steampowered.com/eula/5037200_eula_0)
+
+使用前請自行閱讀並確認官方最新規範，評估相關風險。若對線上使用有疑慮，建議先透過工具的「3 移除本補丁」恢復安裝前的顯示方式，再進行線上遊玩。
+
