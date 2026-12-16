@@ -8,7 +8,7 @@
 
 安裝前請先關閉遊戲。
 
-1. [下載 JustVolleyball-zh-TW-v1.0.6.zip](https://github.com/bardliao04/just-volleyball-traditional-chinese/releases/download/v1.0.6/JustVolleyball-zh-TW-v1.0.6.zip)。
+1. [下載 JustVolleyball-zh-TW-v1.0.7.zip](https://github.com/bardliao04/just-volleyball-traditional-chinese/releases/download/v1.0.7/JustVolleyball-zh-TW-v1.0.7.zip)。
 2. 將壓縮檔完整解壓縮至資料夾，請勿直接在壓縮檔內執行工具。
 3. 開啟「開啟繁中工具.cmd」，依照畫面提示選擇所需功能。
 
@@ -17,6 +17,14 @@
 - **3 移除本補丁**：移除本補丁的效果，恢復安裝前的設定。已停用的舊漢化不會自動啟用。
 
 請避免同時啟用多套漢化，以免發生文字顯示或資源載入衝突。安裝、更新或移除完成後，再重新啟動遊戲確認顯示結果。
+
+## 繁中補丁 v1.0.7
+
+- 大廳右下角新增「繁中補丁 v1.0.7」小字，顯示目前安裝的補丁版本。
+- 進入主選單時自動檢查 GitHub 最新正式版，檢查結果會保留 24 小時。有新版時可選「關閉遊戲並更新」或「稍後」。
+- 選擇更新後，遊戲會儲存並關閉。在更新視窗輸入 `y` 下載、驗證並安裝，輸入 `n` 取消。安裝完成後按任意鍵關閉視窗，再自行從 Steam 開啟遊戲。
+
+**從 v1.0.6 或更早版本升級**，請先手動下載 v1.0.7 ZIP，完整解壓縮後開啟「開啟繁中工具.cmd」，選 **1 安裝或更新**。
 
 ## 繁中補丁 v1.0.6
 
