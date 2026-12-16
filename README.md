@@ -8,7 +8,7 @@
 
 安裝前請先關閉遊戲。
 
-1. [下載 JustVolleyball-zh-TW-v1.0.5.zip](https://github.com/bardliao04/just-volleyball-traditional-chinese/releases/download/v1.0.5/JustVolleyball-zh-TW-v1.0.5.zip)。
+1. [下載 JustVolleyball-zh-TW-v1.0.6.zip](https://github.com/bardliao04/just-volleyball-traditional-chinese/releases/download/v1.0.6/JustVolleyball-zh-TW-v1.0.6.zip)。
 2. 將壓縮檔完整解壓縮至資料夾，請勿直接在壓縮檔內執行工具。
 3. 開啟「開啟繁中工具.cmd」，依照畫面提示選擇所需功能。
 
